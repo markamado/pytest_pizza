@@ -1,0 +1,11 @@
+{
+  "chrome": {
+    "default": "latest",
+    "versions": {
+      "latest": {
+        "path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "port": "0"
+      }
+    }
+  }
+}

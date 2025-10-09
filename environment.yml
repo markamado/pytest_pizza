@@ -1,0 +1,12 @@
+name: skillbox_2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.2
+  - requests=2.32.3
+  - selenium
+  - python-chromedriver-binary
+  - pytest
+  - pip:
+      - allure-pytest
+      - flake8
